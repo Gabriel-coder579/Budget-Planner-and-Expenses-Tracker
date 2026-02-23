@@ -1,0 +1,291 @@
+/* RESET & BASE */
+* {
+    margin: 0;
+    padding: 0;
+    box-sizing: border-box;
+}
+
+body {
+    font-family: 'Inter', sans-serif;
+    background: rgb(151, 174, 211);
+    display: flex;
+    justify-content: center;
+    align-items: center;
+    min-height: 100vh;
+    padding: 20px;
+}
+
+input {
+    font: inherit;
+    border: 1px solid rgba(0, 0, 0, 0.15);
+    border-radius: 4px;
+    padding: 10px 15px;
+    width: 100%;
+}
+
+button {
+    font: inherit;
+    cursor: pointer;
+    transition: all 0.3s;
+}
+
+ul {
+    list-style: none;
+}
+
+/* WRAPPER & APP CONTAINER */
+.wrapper {
+    display: flex;
+    gap: 30px;
+    align-items: flex-start;
+    margin-top: 120px;
+}
+
+.app {
+    display: flex;
+    flex-direction: column;
+    background: #fff;
+    width: 400px;
+    border-radius: 8px;
+    box-shadow: 0 10px 25px rgba(0, 0, 0, 0.1);
+    overflow: hidden;
+    padding-bottom: 30px;
+}
+
+/* TOP SECTION (Balance & Setup) */
+.top {
+    display: flex;
+    flex-direction: column;
+    align-items: center;
+    padding: 30px 20px;
+    background: #f8f9fa;
+    border-bottom: 1px solid #eee;
+    text-align: center;
+}
+
+.first-heading {
+    font-size: 14px;
+    text-transform: uppercase;
+    color: #666;
+    letter-spacing: 1px;
+    margin-bottom: 5px;
+}
+
+.balance-number {
+    font-size: 42px;
+    font-weight: 800;
+    margin-bottom: 20px;
+    display: block;
+    word-wrap: break-word;
+}
+
+/* INITIAL SETUP SECTION */
+.initial-setup {
+    width: 100%;
+    max-width: 250px;
+    padding-top: 15px;
+    border-top: 1px dashed #ccc;
+}
+
+.initial-setup .label {
+    font-size: 11px;
+    font-weight: 700;
+    text-transform: uppercase;
+    color: #888;
+    margin-bottom: 8px;
+}
+
+.btn--setup {
+    background: #2ecc71;
+    color: white;
+    border: none;
+    padding: 8px 15px;
+    border-radius: 4px;
+    font-size: 12px;
+    margin-top: 8px;
+    width: auto;
+}
+
+.btn--setup:hover {
+    background: #27ae60;
+}
+
+/* (Income vs Expenses) */
+.overview {
+    display: flex;
+    width: 90%;
+    margin: 20px auto;
+    border: 1px solid #eee;
+    border-radius: 8px;
+}
+
+.section {
+    flex: 1;
+    display: flex;
+    flex-direction: column;
+    align-items: center;
+    padding: 15px 0;
+}
+
+.section:first-child {
+    border-right: 1px solid #eee;
+}
+
+.second-heading {
+    font-size: 12px;
+    font-weight: 600;
+    text-transform: uppercase;
+    color: #999;
+}
+
+.number {
+    font-size: 20px;
+    font-weight: 700;
+}
+
+.number--income { color: #2ecc71; }
+.number--expense { color: #e74c3c; }
+
+/* FORM */
+.form {
+    width: 90%;
+    margin: 0 auto;
+}
+
+.label {
+    display: block;
+    font-size: 13px;
+    margin-bottom: 5px;
+    font-weight: 500;
+}
+
+.btn {
+    background: #0072e4;
+    color: white;
+    border: none;
+    padding: 15px;
+    border-radius: 8px;
+    width: 100%;
+    font-weight: 600;
+    text-transform: uppercase;
+    margin-top: 10px;
+}
+
+.btn:hover {
+    background: #0056b3;
+}
+
+/* TRANSACTIONS SECTION */
+.transactions-section {
+    width: 300px;
+}
+
+.third-heading {
+    font-size: 14px;
+    text-transform: uppercase;
+    margin-bottom: 15px;
+    color: #333;
+}
+
+.transaction {
+    background: #fff;
+    padding: 15px;
+    margin-bottom: 10px;
+    border-radius: 6px;
+    display: flex;
+    justify-content: space-between;
+    align-items: center;
+    box-shadow: 0 2px 5px rgba(0,0,0,0.05);
+    position: relative;
+    overflow: hidden;
+}
+
+.transaction--income { border-right: 5px solid #2ecc71; }
+.transaction--expense { border-right: 5px solid #e74c3c; }
+
+.transaction__text { font-weight: 500; }
+
+.transaction__btn {
+    position: absolute;
+    top: 0;
+    right: 0;
+    height: 100%;
+    width: 40px;
+    background: #ff4d4d;
+    color: white;
+    display: flex;
+    justify-content: center;
+    align-items: center;
+    opacity: 0;
+    transition: 0.3s;
+}
+
+.transaction:hover .transaction__btn {
+    opacity: 1;
+}
+
+/* RESPONSIVE */
+@media (max-width: 800px) {
+    .wrapper {
+        flex-direction: column;
+        align-items: center;
+    }
+    .app, .transactions-section {
+        width: 100%;
+        max-width: 400px;
+    }
+}
+.transaction-info {
+    display: flex;
+    flex-direction: column;
+}
+
+
+.history-link {
+    display: block;
+    text-align: center;
+    margin-top: 15px;
+    color: #0072e4;
+    background-color: #fff;
+    padding: 5px 15px;
+    border-radius: 5px;
+    text-decoration: none;
+    font-size: 14px;
+    font-weight: 800;
+}
+.history-link:hover {
+    background-color: #0072e4;
+    color: #fff;
+}
+.header {
+    position: absolute;
+    top: 0;
+    left: 0;
+    width: 100%;
+    min-height: 80px;
+    background: rgb(102, 120, 148);
+    display: flex;
+    align-items: center; /* Vertically centering the logo */
+    padding: 0 40px; /* Giving some room from the left edge */
+    z-index: 10;
+}
+.logo {
+    font-weight: 600;
+    color: rgb(53, 192, 53);
+    background-color: #fff;
+    padding: 5px 15px;
+    text-transform: uppercase;
+    font-size: 22px;
+    text-decoration: none; /* Removing the underline from the link */
+    opacity: 0.95;
+    transition: transform 0.2s;
+}
+.logo:hover {
+    transform: translateX(5px);
+}
+
+.logo > span {
+    font-weight: 400;
+    color: rgb(230, 76, 76);
+    font-style: italic;
+}

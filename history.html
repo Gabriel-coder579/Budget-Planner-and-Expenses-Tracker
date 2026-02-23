@@ -1,0 +1,30 @@
+<!DOCTYPE html>
+<html lang="en">
+<head>
+    <meta charset="UTF-8">
+    <meta name="viewport" content="width=device-width, initial-scale=1.0">
+    <title>Transaction History</title>
+    <link rel="stylesheet" href="style.css">
+</head>
+<body>
+    <div class="header">
+        <a href="index.html" class="logo">Back to <span>Planner</span></a>
+    </div>
+
+    <div class="wrapper" style="margin-top: 100px; justify-content: center; flex-direction: column; align-items: center;">
+        <section class="transactions-section" style="width: 100%; max-width: 500px;">
+            <h3 class="third-heading">Full Transaction History</h3>
+            
+            <div style="display: flex; gap: 10px; margin-bottom: 20px;">
+                <!--<button id="download-csv" class="btn" style="background: #27ae60; flex: 1;">Download CSV</button> -->
+                <button id="clear-history" class="btn" style="background: #e74c3c; flex: 1;">Clear All</button>
+            </div>
+
+            <ul id="history-list" class="transactions">
+                </ul>
+        </section>
+    </div>
+
+    <script src="history.js"></script>
+</body>
+</html>
